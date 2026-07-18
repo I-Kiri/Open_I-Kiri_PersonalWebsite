@@ -1,0 +1,64 @@
+/* Style dictionary (for brand consistency)
+
+colours (branded):
+    - very dark-gray: #0A0A0A
+	- dark-gray: #1A1A1A
+    - gray: #333333
+    - light-gray: #E0E0E0
+    - fresh acid-green: #D4FF33
+    - green acid-green: #BFFF00
+
+colours (additional):
+	- black with opacity: rgba(0,0,0,0.3)
+	- very black (2): #0D0D0D
+	- black (2): #121212
+	- dark-gray (2): #2A2A2A
+
+	- asure (for gradient): #00FFCC
+
+gradients:
+	- 10: linear-gradient(90deg, #BFFF00, #00FFCC, #BFFF00)
+	- 15: linear-gradient(90deg, #BFFF00, #BFFF00, #00FFCC)
+
+	- 20: linear-gradient(90deg, #BFFF00, #00FFCC)
+
+	- 30: linear-gradient(135deg, #E0E0E0, #BFFF00);
+
+typography:
+    - h home green text: { color: #BFFF00; font-size: 3rem; font-weight: 700; letter-spacing: -0.02em; }
+    - p home white text: { font-size: 1.5rem; }
+
+    - h3 about gradient text intro: { background: linear-gradient(135deg, #E0E0E0, #BFFF00); background-clip: text; -webkit-background-clip: text; color: transparent;
+                                        font-size: 1.8rem; font-weight: 500; line-height: 1.4; margin-bottom: 1.5rem; }
+    - h3 about gradient text projects: { background: linear-gradient(90deg, #BFFF00, #00FFCC); background-clip: text; -webkit-background-clip: text; color: transparent;
+                                        font-size: 1.65rem; margin-bottom: 1.85rem; }
+    - h3 about gradient text langs: { background: linear-gradient(135deg, #BFFF00, #00FFCC); background-clip: text; -webkit-background-clip: text; color: transparent;
+                                        font-size: 1.3rem;
+                                        text-align: center; }
+    - p about plain white text: { margin-bottom: 1.2rem; }
+    - u about plain white text: { text-decoration-color: #BFFF00; text-underline-offset: 4px; }
+    - a about plain white text: { color: #BFFF00; text-decoration: none; }
+    - a:hover about plain white text: { text-decoration: underline; }
+
+    - h1 blog article content: { color: #BFFF00; font-size: 1.8rem; font-weight: 600; margin: 1.5rem 0 0.75rem 0; }
+    - h2 blog article content: { color: #E0E0E0; font-size: 1.5rem; font-weight: 600; margin: 1.25rem 0 0.5rem 0; }
+    - h3 blog article content: { color: #E0E0E0; font-size: 1.25rem; font-weight: 500; margin: 1rem 0 0.5rem 0; }
+    - h4 blog article content: { color: #E0E0E0; font-size: 1.1rem; font-weight: 500; margin: 0.75rem 0 0.25rem 0; }
+    - p blog article content: { margin-bottom: 1rem; }
+    - a blog article content: { color: #BFFF00; text-decoration: underline; text-underline-offset: 2px;}
+    - a:hover blog article content: { color: #D4FF33; text-decoration: none; }
+
+hrs:
+    - hr gradient small: { background: linear-gradient(90deg, #BFFF00, #00FFCC); height: 2px; width: 80px; border: none; margin: 1rem auto; opacity: 1; }
+    - hr gradient big: { background: linear-gradient(90deg, #BFFF00, #00FFCC); height: 2px; width: 100%; border: none; margin: 1rem 0 1.5rem 0; opacity: 1; }
+    - hr pale green big: { background-color: #BFFF00; height: 2px; width: 100%; border: none; margin: 0.5rem 0 1rem 0; }
+    - hr page black big: { background-color: #2A2A2A; height: 2px; width: 100%; border: none; margin: 2rem 0; }
+
+- buttons:
+    - bt gradient animated home learn more: { display: inline-block; margin-top: 2rem; padding: 0.75rem 2rem;
+                                                background: linear-gradient(90deg, #BFFF00, #00FFCC, #BFFF00); background-size: 200% 100%; transition: all 0.3s ease; animation: shimmer 1s linear infinite;
+                                                border: 3px solid #BFFF00; border-radius: 40px;
+                                                color: #1A1A1A; font-weight: bold; text-decoration: none; }
+    - bt:hover gradient animated home learn more: { background: #BFFF00; animation: none; border-color: #BFFF00; color: #1A1A1A; }
+
+*/

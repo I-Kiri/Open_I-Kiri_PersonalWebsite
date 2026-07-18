@@ -1,0 +1,78 @@
+{
+  "users_s": [
+    "lhuFautpoLhvyTMfzYaSMRFYkvBbmpViKPjxhLkFWaqMzXxNFEQwEwvIsggfdobl",
+    "aWbMkkRcBvRjbycilgZcGnxklWoXtTlGrjGxfObEynSYbIRgecFozCeabUYDmUrV",
+    "ygKBFjrnlwOHZzgMKUJlykkuhuoYVmaHUHFwkzbxPvXTQUdUPOiCUomRAOuPGHDh",
+    "vpIAzoZPvALqROHTLwndgbPtSiVCQEjEmankLiAYLuPDsEfBemZRDrpyQJdxWIFW",
+    "ocBbpZFJJGEXDXaWnXJrZYPoIFxPAuzpZKDPoauvXadmeNAbfuxkGgaKSDGkpyZz",
+    "oMCbdidWnGGWdpQcshrsiTnYsAXUciHFJyrFydbRdQqciORzvDgaonvdyykHXxzi"
+  ],
+  "view_visits_d": {
+    "home": 69,
+    "about": 163,
+    "blog": 114
+  },
+  "users_view_visits_d": {
+    "ocBbpZFJJGEXDXaWnXJrZYPoIFxPAuzpZKDPoauvXadmeNAbfuxkGgaKSDGkpyZz": {
+      "home": 10,
+      "about": 5,
+      "blog": 16
+    },
+    "ygKBFjrnlwOHZzgMKUJlykkuhuoYVmaHUHFwkzbxPvXTQUdUPOiCUomRAOuPGHDh": {
+      "home": 4,
+      "about": 3,
+      "blog": 4
+    },
+    "lhuFautpoLhvyTMfzYaSMRFYkvBbmpViKPjxhLkFWaqMzXxNFEQwEwvIsggfdobl": {
+      "home": 2,
+      "about": 6
+    },
+    "vpIAzoZPvALqROHTLwndgbPtSiVCQEjEmankLiAYLuPDsEfBemZRDrpyQJdxWIFW": {
+      "about": 62,
+      "home": 38,
+      "blog": 48
+    },
+    "aWbMkkRcBvRjbycilgZcGnxklWoXtTlGrjGxfObEynSYbIRgecFozCeabUYDmUrV": {
+      "blog": 6,
+      "about": 74,
+      "home": 5
+    },
+    "oMCbdidWnGGWdpQcshrsiTnYsAXUciHFJyrFydbRdQqciORzvDgaonvdyykHXxzi": {
+      "home": 10,
+      "about": 13,
+      "blog": 40
+    }
+  },
+  "users_articles_visits_d": {
+    "ocBbpZFJJGEXDXaWnXJrZYPoIFxPAuzpZKDPoauvXadmeNAbfuxkGgaKSDGkpyZz": {
+      "the-test-within": 13,
+      "the-story-about": 3
+    },
+    "ygKBFjrnlwOHZzgMKUJlykkuhuoYVmaHUHFwkzbxPvXTQUdUPOiCUomRAOuPGHDh": {
+      "the-test-within": 4
+    },
+    "vpIAzoZPvALqROHTLwndgbPtSiVCQEjEmankLiAYLuPDsEfBemZRDrpyQJdxWIFW": {
+      "the-test-within": 40,
+      "the-story-about": 1,
+      "committees-strugles": 4,
+      "monitory-observation": 2,
+      "committees-struggles": 1
+    },
+    "aWbMkkRcBvRjbycilgZcGnxklWoXtTlGrjGxfObEynSYbIRgecFozCeabUYDmUrV": {
+      "monitory-observation": 6
+    },
+    "oMCbdidWnGGWdpQcshrsiTnYsAXUciHFJyrFydbRdQqciORzvDgaonvdyykHXxzi": {
+      "monitory-observation": 20,
+      "committees-struggles": 9,
+      "the-story-about": 5,
+      "the-test-within": 6
+    }
+  },
+  "articles_unique_reads_d": {
+    "the-story-about": 3,
+    "the-test-within": 4,
+    "committees-strugles": 1,
+    "monitory-observation": 3,
+    "committees-struggles": 2
+  }
+}

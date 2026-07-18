@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>I-Kiri's Personal Site</title>
+    <link rel="stylesheet" href="{{ url_for( 'static', filename='/assets/css/style.css') }}">
+</head>
+
+<body class="about-cover" style="background-image: url({{ url_for( 'static', filename='/assets/img/about-bg.jpg') }})">
+{% extends "navbar.html" %}
+{% block content %}
+
+<!-- ======= Start About Section ======= -->
+<div class="about-text-content">
+	<div class="about-into">
+		<!--<h3>My real name is <u>{{ author_name }}</u>.<br>The energetic and creative person to whom this site belongs.</h3> -->
+		<h3>My skills, expertise, and outlets of energy and creativity.</h3>
+	</div>
+	<div class="about-skills">
+		<p>I studied how to be a proper <u>Data Engineer</u> and <u>Python Developer</u> at <a href="https://mipt.ru/">MIPT (Moscow Institute of Physics and Technology)</a> and yes, I do love building <u>ETLs</u>. Luckily, my current job gives me plenty of that work.</p>
+		<p>I'm now in my <u>third year</u> at one of the <u>top 10</u> Russian banks, working as a <u>developer</u> for Corporate Risks Department. That means I've had to script all sorts of different things (mostly via SQL, Python and Excel), I know what (A/F)IRB, EAD, LGD are, and just how <u>complicated</u> Default Monitoring <u>systems</u> can get (because I'm a part of a team that implements them). I've also learned that <u>speed and precision</u> both matter deeply. And I'm proud to play a role in making our Default Committees <u>faster</u>, <u>more accurate</u> and less stressful through <u>proper automation</u> that reduces the number of operational issues.</p>
+		<p>I really like things to be <u>built right</u>.</p>
+		<p>I also have <u>one year</u> of experience as a Graphic Designer. And thanks to studying PR and advertising at university (<a href="https://lunn.ru/en">LUNN, Linguistics University of Nizhny Novgorod</a>), I picked up some sense of how to write good copy. I genuinely enjoy both text and graphics as well as good code. So if there's a need - I'm always happy to jump in.</p>
+	</div>
+	<hr>
+	<div class="about-stack">
+		<h3 class="about-stack-intro">What I Bring:</h3>
+			<ul>
+				<li><p>ETL Pipelines</p></li>
+				<li><p>MS SQL Server</p></li>
+				<li><p>PostgreSQL</p></li>
+				<li><p>Python (ETL, Data Analytics)</p></li>
+				<li><p>Linux / Bash</p></li>
+				<li><p>Excel Automation</p></li>
+			</ul>
+		<h4>in Data Engineering</h4>
+			<ul>
+				<li><p>IRB / AIRB</p></li>
+				<li><p>EAD / LGD</p></li>
+				<li><p>Default Monitoring</p></li>
+				<li><p>Basel Compliance</p></li>
+            	<li><p>Technical Writing (Business Requirements, Normative Docs)</p></li>
+			</ul>
+		<h4>in Banking & Risks</h4>
+			<ul>
+				<li><p>OOP & Unit Testing & Virtual Environments</p></li>
+				<li><p>Git & Clear Documentation (README, requirements, instructions)</p></li>
+				<li><p>Android (Kotlin, MVVM)</p></li>
+			</ul>
+		<h4>in Software Engineering & Product</h4>
+			<ul>
+				<li><p>Hadoop / Hive / pySpark / Java / JavaScript (all academic)</p></li>
+				<li><p>Graphic Design</p></li>
+				<li><p>Brand Management</p></li>
+				<li><p>Product Management (Brand, Patreon, Google Play)</p></li>
+            	<li><p>Copywriting</p></li>
+			</ul>
+		<h4 class="about-stack-endin">in Other Areas</h4>
+	</div>
+	<div class="about-projects">
+		<h3>The Projects I'm Proud Of:</h3>
+		<ol>
+			<li>
+				<p>This digital garden of mine. Explore it further: <a href="{{ url_for('blog') }}">read the articles I wrote.</a></p>
+			</li>
+			<li>
+				<!--<p>Sold job-made ETL that cannot show everyone due to NDA. Thankfully I can describe the difficulties I met:</p> -->
+				<p>Solid ETLs. I cannot disclose the details due to NDA, however, I can describe the difficulties I met and the ways I heroically overcame them:</p>
+				<ul class="job-links-list">
+					<li>
+						<p><a href="{{ url_for('blog', slug=about_dflt_comm_slug) }}">Read</a> about what I stumbled upon while automating our Default Committees.</p>
+					</li>
+					<li>
+						<p><a href="{{ url_for('blog', slug=about_dflt_monitor_slug) }}">See</a> what I have observed during renewing and refactoring entry points of our Default Monitoring processes.</p>
+					</li>
+				</ul>
+			</li>
+			<li>
+				<!--<p>Genial Android App - the result of me pushing myself into learning Android development to improve my understanding of product creation in general.<br>Kotlin, OS 7-17, translated into the three languages I know (Czech excluded), just as this website. See it on:</p>-->
+				<p>Genial Android App - the result of me pushing myself into learning Android development to improve my understanding of product creation in general.<br>Kotlin, OS 7-17, translated into three languages. See it on:</p>
+				<ul class="app-links-list">
+					<!--<li>
+						<p><u>GooglePlay</u>:
+							<a href="{{ genialmarx_googleplay }}" class="app-link-icon" logo-tooltip="See the app on GooglePlay">
+								<img src="{{ url_for( 'static', filename='/assets/img/google-play-ic.png') }}" class="app-logo-img" alt="GooglePlayLogo">
+							</a>
+						</p>
+					</li>-->
+					<li>
+						<p><u>GitHub</u>:
+							<a href="{{ genialmarx_github }}" class="app-link-icon" logo-tooltip="See the app on GitHub">
+								<img src="{{ url_for( 'static', filename='/assets/img/github-ic.png') }}" class="app-logo-img" alt="GitHubLogo">
+							</a>
+						</p>
+					</li>
+				</ul>
+			</li>
+			<li>
+				<p>My newborn pet-project for market monitoring (full ETL; Prefect, Python, PQSQL18), for now just on test data: <a href="{{ marketpulse_github }}">see it on my GitHub.</a></p>
+			</li>
+		</ol>
+	</div>
+	<hr>
+	<div class="about-contact-info">
+		<div class="about-contact-links" id="contact-link-section">
+			<p class="about-contact-intro">
+				If you are another soul looking for a<br><u>contributor</u>, <u>colleague</u> or even a <u>friend</u><br>feel free to contact me at:
+			</p>
+			<p class="about-contact-img-links">
+				<a id="aimed-logo" href="{{ link_telegram }}" logo-tooltip="Preferred! Telegram user '{{ username_telegram }}'">
+					<img src="{{ url_for( 'static', filename='/assets/img/telegram-ic.png') }}" class="logo-img" alt="TelegramLogo">
+				</a>
+				<a href="{{ link_whatsapp }}" logo-tooltip="WhatsApp user '{{ username_whatsapp }}'">
+					<img src="{{ url_for( 'static', filename='/assets/img/whatsapp-ic.png') }}" class="logo-img" alt="WhatsAppLogo">
+				</a>
+				<a href="{{ link_linkedin }}" logo-tooltip="LinkedIn user '{{ username_linkedin }}'">
+					<img src="{{ url_for( 'static', filename='/assets/img/linkedin-ic.png') }}" class="logo-img" alt="LinkedInLogo">
+				</a>
+				<a href="{{ link_github }}" logo-tooltip="GitHub user '{{ username_github }}'">
+					<img src="{{ url_for( 'static', filename='/assets/img/github-ic.png') }}" class="logo-img" alt="GitHubLogo">
+				</a>
+				<a id="mail-logo" href="mailto:{{ link_googlemail }}" target="_blank" logo-tooltip="Contact me via '{{ username_googlemail }}'">
+					<img src="{{ url_for( 'static', filename='/assets/img/google-mail-ic.png') }}" class="logo-img" alt="GoogleMailLogo">
+				</a>
+			</p>
+		</div>
+		<div class="about-contact-langs">
+			<h3 class="about-contact-langs-intro">The languages I speak are:</h3>
+			<ul>
+				<li><p>English</p></li>
+				<li><p>Russian</p></li>
+				<li><p>German</p></li>
+				<li><p>Czech (a bit)</p></li>
+			</ul>
+		</div>
+	</div>
+</div>
+<!-- ======= End About Section ======= -->
+
+<!-- ======= Start Script Section ======= -->
+<!-- ======= End Script Section ======= -->
+
+{% endblock %}
+</body>
+</html>

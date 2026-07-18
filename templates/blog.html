@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>I-Kiri's Personal Site</title>
+    <link rel="stylesheet" href="{{ url_for( 'static', filename='/assets/css/style.css') }}">
+</head>
+
+<body>
+{% extends "navbar.html" %}
+{% block content %}
+
+<!-- ======= Start Blog Section ======= -->
+<main class="blog-page-layout">
+    <div class="blog-page-inner-container">
+        <aside class="blog-page-sidebar">
+
+            <h3 class="articles-list-headline">Open Notebook</h3>
+            <hr class="articles-list-headline-hr">
+            <ul id="articles-personal" class="list-articles-group">
+            {% for article in articles %}
+                <li class="{% if selected and selected.id == article.id %}active{% endif %}">
+                    <a href="{{ url_for('blog', slug=article.slug) }}">
+                        {{ article.name }}
+                        {% if article.slug in articles_unique_reads %}
+                            <span class="blog-reads-count">
+                                <img src="{{ url_for( 'static', filename='/assets/img/eye-ic.png') }}" class="reads-counter-img" alt="ReadsCounterIcon">
+                                {{ articles_unique_reads[article.slug] }}
+                            </span>
+                        {% else %}
+                            <span class="blog-reads-count">
+                                <img src="{{ url_for( 'static', filename='/assets/img/eye-ic.png') }}" class="reads-counter-img" alt="ReadsCounterIcon">
+                                0
+                            </span>
+                        {% endif %}
+                        <br>
+                        <small>{{ article.date }}</small>
+                    </a>
+                </li>
+            {% endfor %}
+            </ul>
+
+        </aside>
+        <div class="blog-page-article-container">
+            {% if selected %}
+                <h1 class="article-title">{{ selected.name }}</h1>
+                <p class="article-date">{{ selected.date }}</p>
+                <hr class="article-title-hr">
+                <div class="blog-page-article-content">{{ content | safe }}</div>
+            {% else %}
+                <p>Select an article from the sidebar.</p>
+            {% endif %}
+        </div>
+    </div>
+</main>
+<!-- ======= End Blog Section ======= -->
+
+<!-- ======= Start Script Section ======= -->
+<!-- ======= End Script Section ======= -->
+
+{% endblock %}
+</body>
+</html>

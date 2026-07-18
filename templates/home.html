@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>I-Kiri's Personal Site</title>
+    <link rel="stylesheet" href="{{ url_for( 'static', filename='/assets/css/style.css') }}">
+</head>
+
+<body class="home-cover" style="background-image: url({{ url_for( 'static', filename='/assets/img/home-bg.jpg') }})">
+{% extends "navbar.html" %}
+{% block content %}
+
+<!-- ======= Start Hero Section ======= -->
+<div class="hero-text-content">
+    <h1>I am {{ hero_name }}</h1>
+    <p class="hero-titles">
+        <span class="hero-title-typed" data-typed-items="{{ hero_titles }}">
+        </span>
+    </p>
+    <p>
+        <a class="hero-learn-more-bt" href="{{ url_for('about') }}" role="button">Learn More</a>
+    </p>
+</div>
+<!-- ======= End Hero Section ======= -->
+
+<!-- ======= Start Script Section ======= -->
+<script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+<script src="{{ url_for( 'static', filename='/assets/js/titles_typed.js') }}"></script>
+<!-- ======= End Script Section ======= -->
+
+{% endblock %}
+</body>
+</html>

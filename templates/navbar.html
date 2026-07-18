@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I-Kiri's Personal Site</title>
+    <link rel="stylesheet" href="{{ url_for( 'static', filename='/assets/css/style.css') }}">
+</head>
+
+<body>
+<!-- ======= Start Navigation Section ======= -->
+    <nav class="nav-main-container">
+        <div class="nav-grid">
+            <div class="nav-left">
+
+            </div>
+            <div class="nav-center">
+
+            </div>
+            <div class="nav-right">
+                <a href="/" class="{% if request.path == '/' %}active{% endif %}">HOME</a>
+                <a href="/about" class="{% if request.path == '/about' %}active{% endif %}">ABOUT</a>
+                <a href="/blog" class="{% if request.path == '/blog' %}active{% endif %}">BLOG</a>
+            </div>
+        </div>
+    </nav>
+<!-- ======= End Navigation Section ======= -->
+
+<!-- ======= Start Script Section ======= -->
+<!-- ======= End Script Section ======= -->
+
+    <main class="content-wrapper">
+        {% block content %}{% endblock %}
+    </main>
+    {% include "footer.html" %}
+</body>
+</html>
