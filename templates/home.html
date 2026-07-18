@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="hero-text-content">
+    <h1>I am {{ hero_name }}</h1>
+    <p class="hero-titles">
+        <span class="hero-title-typed" data-typed-items="{{ hero_titles }}"></span>
+    </p>
+    <p>
+        <a class="hero-learn-more-bt" href="/about.html" role="button">Learn More</a>
+    </p>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+<script src="/static/assets/js/titles_typed.js"></script>
+{% endblock %}

@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+
+{% block content %}
+<main class="blog-page-layout">
+    <div class="blog-page-inner-container">
+        <aside class="blog-page-sidebar">
+            <h3 class="articles-list-headline">Open Notebook</h3>
+            <hr class="articles-list-headline-hr">
+            <ul id="articles-personal" class="list-articles-group">
+            {% for article in articles %}
+                <li class="{% if selected and selected.slug == article.slug %}active{% endif %}">
+                    <a href="/blog/{{ article.slug }}.html">
+                        {{ article.name }}<br>
+                        <small>{{ article.date }}</small>
+                    </a>
+                </li>
+            {% endfor %}
+            </ul>
+        </aside>
+        <div class="blog-page-article-container">
+            {% if selected %}
+                <h1 class="article-title">{{ selected.name }}</h1>
+                <p class="article-date">{{ selected.date }}</p>
+                <hr class="article-title-hr">
+                <div class="blog-page-article-content">{{ selected.html_content | safe }}</div>
+            {% else %}
+                <p>Select an article from the sidebar.</p>
+            {% endif %}
+        </div>
+    </div>
+</main>
+{% endblock %}
