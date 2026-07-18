@@ -2,12 +2,12 @@
 
 {% block content %}
 <div class="hero-text-content">
-    <h1>I am {{ hero_name }}</h1>
+    <h1>{{ strings.home_iam }} {{ strings.hero_name }}</h1>
     <p class="hero-titles">
-        <span class="hero-title-typed" data-typed-items="{{ hero_titles }}"></span>
+        <span class="hero-title-typed" data-typed-items="{{ strings.hero_titles|join(',') }}"></span>
     </p>
     <p>
-        <a class="hero-learn-more-bt" href="/about.html" role="button">Learn More</a>
+        <a class="hero-learn-more-bt" href="{{ localized_url('about.html', current_lang) }}" role="button">{{ strings.home_learn_more }}</a>
     </p>
 </div>
 <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>

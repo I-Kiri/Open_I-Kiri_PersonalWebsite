@@ -5,12 +5,16 @@
         </div>
         <div class="footer-center">
             <p class="footer-text">
-                Made from pure enthusiasm by {{ hero_name }} on {{ start_date }}. Updated on {{ update_date }}.
+                {{ strings.footer_text.format(
+                    hero_name=strings.hero_name,
+                    start_date=start_date,
+                    update_date=update_date
+                ) }}
             </p>
         </div>
         <div class="footer-right">
-            <a href="/about.html#contact-link-section" class="footer-contact-link">
-                Contact me :)
+            <a href="{{ localized_url('about.html', current_lang) }}#contact-link-section" class="footer-contact-link">
+                {{ strings.footer_contact }}
             </a>
         </div>
     </div>

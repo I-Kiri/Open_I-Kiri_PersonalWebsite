@@ -1,15 +1,19 @@
 <nav class="nav-main-container">
     <div class="nav-grid">
         <div class="nav-left">
-
+            {% for code, name in other_langs.items() %}
+                <a href="{{ localized_url(request_path, code) }}" class="lang-flag">
+                    <img src="/static/assets/img/flag-{{ code }}.svg?v=6" class="{% if current_lang  == code %}active{% endif %}" alt="{{ name }}" title="{{ name }}">
+                </a>
+            {% endfor %}
         </div>
         <div class="nav-center">
 
         </div>
         <div class="nav-right">
-            <a href="/" class="{% if navbar_active_page  == 'home' %}active{% endif %}">HOME</a>
-            <a href="/about.html" class="{% if navbar_active_page == 'about' %}active{% endif %}">ABOUT</a>
-            <a href="/blog/" class="{% if navbar_active_page == 'blog' %}active{% endif %}">BLOG</a>
+            <a href="{{ localized_url('index.html', current_lang) }}" class="{% if navbar_active_page  == 'home' %}active{% endif %}">{{ strings.nav_home }}</a>
+            <a href="{{ localized_url('about.html', current_lang) }}" class="{% if navbar_active_page == 'about' %}active{% endif %}">{{ strings.nav_about }}</a>
+            <a href="{{ localized_url('blog/index.html', current_lang) }}" class="{% if navbar_active_page == 'blog' %}active{% endif %}">{{ strings.nav_blog }}</a>
         </div>
     </div>
 </nav>

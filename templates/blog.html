@@ -4,12 +4,12 @@
 <main class="blog-page-layout">
     <div class="blog-page-inner-container">
         <aside class="blog-page-sidebar">
-            <h3 class="articles-list-headline">Open Notebook</h3>
+            <h3 class="articles-list-headline">{{ strings.blog_list_headline }}</h3>
             <hr class="articles-list-headline-hr">
             <ul id="articles-personal" class="list-articles-group">
             {% for article in articles %}
                 <li class="{% if selected and selected.slug == article.slug %}active{% endif %}">
-                    <a href="/blog/{{ article.slug }}.html">
+                    <a href="{{ localized_url('blog/' ~ article.slug ~ '.html', current_lang) }}">
                         {{ article.name }}<br>
                         <small>{{ article.date }}</small>
                     </a>

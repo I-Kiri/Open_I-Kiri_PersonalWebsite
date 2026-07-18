@@ -69,10 +69,13 @@ hr {
     align-items: center;
 }
 
-/* Left empty column */
+/* Left column with lang switcher */
 .nav-left {
     justify-self: start;
-    visibility: hidden;
+    visibility: visible;
+    display: flex;
+    align-items: center;
+    gap: 1.05rem;
 }
 /* Center empty column */
 .nav-center {
@@ -83,7 +86,37 @@ hr {
 .nav-right {
     justify-self: center;
     display: flex;
-    gap: 1.2rem;
+    gap: 0.88rem;
+}
+
+/* Navbar language items */
+.lang-flag {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 0;
+    text-decoration: none;
+}
+/* Navbar language image */
+.lang-flag img {
+    display: block;
+    height: 1.6rem;
+    width: auto;
+    border-radius: 4px;
+}
+/* Navbar language on hover */
+.lang-flag:hover img {
+    filter: drop-shadow(0 0 4px #BFFF00)
+            drop-shadow(0 0 6px #00FFCC);
+    border: 1px solid #BFFF00;
+    transform: scale(1.02);
+}
+/* Navbar language active */
+.lang-flag img.active {
+    filter: drop-shadow(0 0 4px #BFFF00)
+            drop-shadow(0 0 6px #00FFCC);
+    border: 1px solid #BFFF00;
+    transform: scale(1.02);
 }
 
 /* Navbar pages (text) */
@@ -94,8 +127,8 @@ hr {
     letter-spacing: 0.05em;
 
     text-decoration: none;
-    transition: color 0.2s ease;        /* re‑enabled smooth hover */
-    text-transform: uppercase;          /* ensure uppercase (already in HTML) */
+    transition: color 0.2s ease;    /* re‑enabled smooth hover */
+    text-transform: uppercase;  /* ensure uppercase (already in HTML) */
 }
 /* Navbar page on hover */
 .nav-right a:hover {
@@ -111,7 +144,7 @@ hr {
 /* Main container */
 .footer-main-container {
     background-color: #0D0D0D;
-    border-top: 1px solid #333333;
+    border-top: 2px solid #333333;
     padding: 1rem 1.5rem;
     width: 100%;
 }
@@ -1210,6 +1243,12 @@ body.about-cover .content-wrapper {
 /* ---------- Navbar Responsive ---------- */
 /* Medium Devices (max-width: 768px) */
 @media (max-width: 768px) {
+    .lang-flag img {
+        height: 1.2rem;
+    }
+    .nav-left {
+        gap: 0.5rem;
+    }
     .nav-right a {
         font-size: 0.95rem;
         letter-spacing: 0.03em;
@@ -1223,15 +1262,32 @@ body.about-cover .content-wrapper {
 @media (max-width: 480px) {
     .nav {
         display: flex;
+        flex-wrap: wrap; /*!!!*/
         justify-content: center;
-        gap: 1rem;
+        /*gap: 1rem;*/ /*!!!*/
+        gap: 0.5rem 1rem; /*!!!*/
         padding: 0 0.5rem;
     }
-    .nav-left, .nav-center {
+    .nav-left {
+        display: flex; /*!!!*/
+        order: 2; /*!!!*/
+        gap: 0.4rem; /*!!!*/
+    }
+    /*.nav-left, .nav-center {*/ /*!!!*/
+    .nav-center {
         display: none;
     }
     .nav-right {
         justify-self: auto;
+
+        display: flex; /*!!!*/
+        order: 1; /*!!!*/
+        gap: 0.8rem; /*!!!*/
+        flex-wrap: wrap; /*!!!*/
+        justify-content: center; /*!!!*/
+    }
+    .lang-flag img {
+        height: 1.1rem; /*!!!*/
     }
 }
 
